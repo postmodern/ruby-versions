@@ -101,3 +101,6 @@ e4fdef7c033ffbf4bdb7e2725e66461371496630  truffleruby-jvm-34.0.0-linux-amd64.tar
 89e8b8fa6ab21a5a78c99497201033f3db9e7d92  truffleruby-jvm-40.0.0-linux-amd64.tar.gz
 88cd344901af4b604ea433fc3d1995ae2d8d3da3  truffleruby-jvm-40.0.0-linux-aarch64.tar.gz
 cd055c9e8009b8e2f4859433d2ee83859b3d39f5  truffleruby-jvm-40.0.0-macos-aarch64.tar.gz
+542f3f9803035ef2db26b6327f67d5f650e06602  truffleruby-jvm-40.1.0-linux-amd64.tar.gz
+90ef4fc02000b81dd16f8c28451a7fc1e4cfc682  truffleruby-jvm-40.1.0-linux-aarch64.tar.gz
+acd1b251172b202c61e022d4e567f5cc47cbb4eb  truffleruby-jvm-40.1.0-macos-aarch64.tar.gz

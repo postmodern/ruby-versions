@@ -152,3 +152,6 @@ b1e1b343640852adb3baf63f50197b11  truffleruby-34.0.1-linux-amd64.tar.gz
 ad0d3b9d121cddd7feb60a8ddc029eb4  truffleruby-40.0.0-linux-amd64.tar.gz
 c68aa2ac3e024136d512f8b2782e6868  truffleruby-40.0.0-linux-aarch64.tar.gz
 465f9c18edd16e2610dbf6a78d08769a  truffleruby-40.0.0-macos-aarch64.tar.gz
+443e6788f5dec939086d56a70cab5067  truffleruby-40.1.0-linux-amd64.tar.gz
+0cd7ee7fc17c67a391e653af633091a6  truffleruby-40.1.0-linux-aarch64.tar.gz
+93dc2c8b4185346e20df4fcc6ccd7f83  truffleruby-40.1.0-macos-aarch64.tar.gz
